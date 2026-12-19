@@ -36,14 +36,6 @@ const values = [
 
 const team = [
   {
-    name: "Jean Amukwatse",
-    role: "Founder & CEO",
-    bio: "Leading product vision, partnerships, and the path from prototype to fields across Uganda.",
-    linkedin: "https://www.linkedin.com/in/jean-amukwatse-a75821182",
-    twitter: "#",
-    image: "/images/team/jamukwat.png",
-  },
-  {
     name: "Prof. Jude Lubega",
     role: "Tech Advisor",
     bio: "Guiding technical architecture, research translation, and responsible AI deployment.",
