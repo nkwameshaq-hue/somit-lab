@@ -14,14 +14,14 @@ const playfair = Playfair_Display({
   subsets: ["latin"],
 });
 
-const siteUrl = "https://somit-lab-ten.vercel.app";
+const siteUrl = "https://somitlab.com";
 const siteDescription =
-  "SoMIT Lab brings AI-powered soil testing and precision agriculture to Uganda, helping farmers understand soil nutrients and make more informed crop and fertilizer decisions.";
+  "SoMIT Lab develops AI-powered soil testing and precision agriculture tools for Uganda and Africa. Get fast soil nutrient insights and practical fertilizer guidance for more informed farming decisions.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: {
-    default: "AI-Powered Soil Testing & Precision Agriculture in Uganda | SoMIT Lab",
+    default: "AI Soil Testing & Precision Agriculture in Uganda",
     template: "%s | SoMIT Lab",
   },
   description: siteDescription,
@@ -45,7 +45,7 @@ export const metadata: Metadata = {
     type: "website",
     url: siteUrl,
     siteName: "SoMIT Lab",
-    title: "AI-Powered Soil Testing & Precision Agriculture in Uganda | SoMIT Lab",
+    title: "AI Soil Testing & Precision Agriculture in Uganda | SoMIT Lab",
     description: siteDescription,
     locale: "en_UG",
     images: [
@@ -53,13 +53,13 @@ export const metadata: Metadata = {
         url: "/images/farmers.jpg",
         width: 1200,
         height: 630,
-        alt: "Farmers and precision agriculture in Uganda — SoMIT Lab",
+        alt: "Ugandan farmer in the field — SoMIT Lab precision agriculture",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "AI-Powered Soil Testing & Precision Agriculture in Uganda | SoMIT Lab",
+    title: "AI Soil Testing & Precision Agriculture in Uganda | SoMIT Lab",
     description: siteDescription,
     images: ["/images/farmers.jpg"],
   },
@@ -84,9 +84,10 @@ const organizationJsonLd = {
   },
   knowsAbout: [
     "Soil testing",
+    "Soil nutrient analysis",
     "Precision agriculture",
     "Agricultural artificial intelligence",
-    "Soil nutrient analysis",
+    "Fertilizer recommendations",
     "Sustainable farming",
   ],
 };
@@ -97,7 +98,7 @@ const websiteJsonLd = {
   name: "SoMIT Lab",
   alternateName: "Soil Mobile Testing Laboratory",
   url: siteUrl,
-  inLanguage: "en",
+  inLanguage: "en-UG",
   description: siteDescription,
 };
 
