@@ -2,8 +2,18 @@ import type { Metadata } from "next";
 import { AboutContent } from "@/components/about/AboutContent";
 
 export const metadata: Metadata = {
-  title: "About Us",
-  description: "Learn about SoMIT Lab's mission, vision, and the team bringing precision agriculture to Ugandan farmers.",
+  title: "About SoMIT Lab",
+  description:
+    "Meet SoMIT Lab and learn how we are building accessible AI-powered soil testing and precision agriculture tools for farmers in Uganda and across Africa.",
+  alternates: {
+    canonical: "/about",
+  },
+  openGraph: {
+    title: "About SoMIT Lab | Precision Agriculture in Africa",
+    description:
+      "Our mission is to make trustworthy soil intelligence fast, affordable, and actionable for African farmers.",
+    url: "/about",
+  },
 };
 
 export default function AboutPage() {
