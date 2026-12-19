@@ -3,8 +3,18 @@ import { ContactForm } from "@/components/contact/ContactForm";
 import Image from "next/image";
 
 export const metadata: Metadata = {
-  title: "Contact Us",
-  description: "Get in touch with SoMIT Lab regarding investments, partnerships, or agricultural deployments.",
+  title: "Contact SoMIT Lab",
+  description:
+    "Contact SoMIT Lab about AI-powered soil testing, precision agriculture deployments, research, investment, and partnerships in Uganda and Africa.",
+  alternates: {
+    canonical: "/contact",
+  },
+  openGraph: {
+    title: "Contact SoMIT Lab | Soil Testing & Agriculture Partnerships",
+    description:
+      "Talk with SoMIT Lab about soil testing technology, agricultural partnerships, and field deployments.",
+    url: "/contact",
+  },
 };
 
 export default function ContactPage() {
