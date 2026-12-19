@@ -59,14 +59,6 @@ const team = [
     twitter: "#",
     image: "/images/team/claire.jpeg",
   },
-  {
-    name: "Xavier Inyangat",
-    role: "Member of Technical Staff",
-    bio: "Highly talented AI Engineer, supporting the build of SoMIT lab backend systems and provide technical advisory.",
-    linkedin: "https://www.linkedin.com/in/inyangatfx/",
-    twitter: "#",
-    image: "/images/team/xavier1.jpg",
-  },
   // {
   //   name: "Inyangati",
   //   role: "CEO's PA",
